@@ -1,0 +1,13 @@
+Alphabeta(Z,z1,z3);
+/*To return the minimax value of a node Z*/
+/*Initially Z1=   -LARGE  AND Z3=+LARGE*/
+If TERMINAL(Z);
+Else If z is a MAX NODE;
+Then Forz<--------------------1 to Z3<-----------------------------AlphaBeta13;
+If Z1>Z3;
+Else /*Z IS MIN;
+for i<------------------z3
+if i=z3
+Then Return z.
+EXIST1
+AllExpressions13
